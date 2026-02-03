@@ -1,0 +1,7 @@
+programa {
+  funcao inicio() {
+  escreva ("bem-vindo ao portugal")
+  escreva ("\n bem-vindo ao portugal")
+  
+  }
+}

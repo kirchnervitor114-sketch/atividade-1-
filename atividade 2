@@ -1,0 +1,6 @@
+programa {
+  funcao inicio() {
+ escreva ("design thinking é uma abordagem inovadora")   
+ escreva ("\n design thinking é uma abordagem inovadora")
+  }
+}
